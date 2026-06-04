@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { navItems } from '../../mock';
 import { Menu, X } from 'lucide-react';
 
@@ -6,6 +6,9 @@ const Navigation = ({ onGetInTouchClick }) => {
   const [activeSection, setActiveSection] = useState('hero');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+
+  // Memoize filtered nav items to prevent recalculation on every render
+  const desktopNavItems = useMemo(() => navItems.filter(item => item.id !== 'hero'), []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,7 +64,7 @@ const Navigation = ({ onGetInTouchClick }) => {
 
         {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center gap-8 bg-black/30 backdrop-blur-md px-6 py-3 rounded-full border border-purple-500/20">
-          {navItems.filter(item => item.id !== 'hero').map((item) => (
+          {desktopNavItems.map((item) => (
             <button
               key={item.id}
               onClick={() => scrollToSection(item.id)}

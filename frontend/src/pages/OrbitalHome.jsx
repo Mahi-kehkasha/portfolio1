@@ -66,7 +66,6 @@ const OrbitalHome = () => {
         setFormStatus({ type: 'error', message: data.message || 'Something went wrong. Please try again.' });
       }
     } catch (error) {
-      console.error('Contact form error:', error);
       setFormStatus({ type: 'error', message: 'Failed to send message. Please try again later.' });
     } finally {
       setIsSubmitting(false);
