@@ -2,12 +2,12 @@
 
 export const personalInfo = {
   name: "Maheen Kehkasha",
-  title: "Digital Marketer & Web Developer",
+  title: "Digital Marketer & Social Media Manager",
   location: "Bengaluru, India",
   tagline: "I Build & Grow Digital Systems That Drive Results",
-  description: "I don't just build websites — I make them grow. Combining digital marketing strategy with full-stack development to create systems that convert.",
+  description: "I don't just build websites — I make them grow. Combining digital marketing strategy with social media management to create systems that convert.",
   primarySkill: "Digital Marketer",
-  secondarySkill: "Web Developer",
+  secondarySkill: "Social Media Manager",
   phone: "+91 7899275871",
   email: "connectmaheenk@gmail.com",
   experience: "1+ Years"
@@ -123,14 +123,18 @@ export const projects = [
 ];
 
 export const skills = [
-  { name: "React.js", category: "dev", level: 85 },
-  { name: "Node.js", category: "dev", level: 82 },
-  { name: "MongoDB", category: "dev", level: 80 },
-  { name: "Express.js", category: "dev", level: 83 },
+  { name: "Social Media Management", category: "marketing", level: 95 },
+  { name: "Content Strategy & Planning", category: "marketing", level: 92 },
+  { name: "Digital Marketing Strategy", category: "marketing", level: 90 },
   { name: "SEO", category: "marketing", level: 90 },
-  { name: "Google Ads", category: "marketing", level: 85 },
+  { name: "Social Media Marketing", category: "marketing", level: 90 },
+  { name: "Content Creation", category: "marketing", level: 88 },
   { name: "Meta Ads", category: "marketing", level: 88 },
-  { name: "Analytics", category: "marketing", level: 87 }
+  { name: "Brand Building & Personal Branding", category: "marketing", level: 87 },
+  { name: "Analytics", category: "marketing", level: 87 },
+  { name: "Community Management", category: "marketing", level: 85 },
+  { name: "Google Ads", category: "marketing", level: 85 },
+  { name: "Email Marketing", category: "marketing", level: 80 }
 ];
 
 export const navItems = [
