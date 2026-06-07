@@ -61,6 +61,18 @@ export const services = [
 
 export const projects = [
   {
+    id: 0,
+    name: "Sanz International",
+    url: "https://sanzedu.com",
+    category: "Education",
+    challenge: "A decade-old guidance brand needed a digital presence as honest and data-driven as its service — one that converts confused students into booked sessions.",
+    approach: "Bold, high-contrast site with clear study-abroad and career-intelligence paths, confident messaging, and a prominent free-session CTA.",
+    outcome: "A trustworthy, conversion-focused site that turns student uncertainty into booked consultations.",
+    image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?crop=entropy&cs=srgb&fm=jpg&q=85",
+    featured: true,
+    isNew: true
+  },
+  {
     id: 1,
     name: "Builder Bro",
     url: "https://builderbro.construction",

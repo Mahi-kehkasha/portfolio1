@@ -32,19 +32,36 @@ const BoldProjectsSection = () => {
                 key={project.id}
                 className={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${
                   isEven ? '' : 'lg:grid-flow-dense'
-                }`}
+                } ${project.featured ? 'relative' : ''}`}
                 initial={{ opacity: 0, y: 80 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
+                {/* Featured Project Gradient Border Glow */}
+                {project.featured && (
+                  <div 
+                    className="absolute -inset-4 bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] rounded-3xl opacity-30 blur-xl -z-10"
+                    style={{
+                      animation: 'pulse 3s ease-in-out infinite'
+                    }}
+                  />
+                )}
+                
                 {/* Image Side */}
                 <motion.div
                   className={`${isEven ? '' : 'lg:col-start-2'} relative group`}
                   whileHover={{ scale: 1.03 }}
                   transition={{ duration: 0.4 }}
                 >
-                  <div className="glass-card overflow-hidden relative">
+                  <div className={`glass-card overflow-hidden relative ${
+                    project.featured 
+                      ? 'border-2 border-transparent bg-gradient-to-r from-[#7C3AED]/20 via-[#C026D3]/20 to-[#FF5C39]/20 bg-origin-border' 
+                      : ''
+                  }`}
+                  style={project.featured ? {
+                    boxShadow: '0 0 30px rgba(124, 58, 237, 0.3), 0 0 60px rgba(192, 38, 211, 0.2)'
+                  } : {}}>
                     <motion.img
                       src={project.image}
                       alt={project.name}
@@ -58,6 +75,20 @@ const BoldProjectsSection = () => {
                         {project.category}
                       </span>
                     </div>
+                    
+                    {/* "Latest" Badge for Featured Project */}
+                    {project.isNew && (
+                      <div className="absolute top-6 right-6">
+                        <span 
+                          className="px-4 py-2 bg-gradient-to-r from-[#7C3AED] to-[#FF5C39] text-white rounded-full text-xs font-bold uppercase tracking-wider shadow-lg"
+                          style={{
+                            boxShadow: '0 4px 15px rgba(124, 58, 237, 0.5)'
+                          }}
+                        >
+                          Latest
+                        </span>
+                      </div>
+                    )}
                     
                     {/* Gradient Overlay on Hover */}
                     <motion.div
