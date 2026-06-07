@@ -58,9 +58,13 @@ const Navigation = ({ onContactClick }) => {
     <nav 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled 
-          ? 'bg-[#0E0B1F]/70 backdrop-blur-xl border-b border-[#7C3AED]/20 shadow-lg shadow-[#7C3AED]/5' 
+          ? 'bg-[#0E0B1F]/80 backdrop-blur-xl shadow-lg' 
           : 'bg-transparent'
       }`}
+      style={{
+        borderBottom: isScrolled ? '1px solid transparent' : 'none',
+        borderImage: isScrolled ? 'linear-gradient(90deg, rgba(124, 58, 237, 0.3), rgba(192, 38, 211, 0.3), rgba(255, 92, 57, 0.3)) 1' : 'none'
+      }}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* MK Monogram Logo - Gradient with Glow on Hover */}
@@ -73,37 +77,53 @@ const Navigation = ({ onContactClick }) => {
           <span className="absolute inset-0 opacity-0 group-hover:opacity-100 blur-xl bg-gradient-to-r from-[#7C3AED] to-[#C026D3] rounded-full transition-opacity duration-300 -z-10" />
         </button>
 
-        {/* Desktop Navigation - Animated Gradient Underline & Scroll-Spy */}
+        {/* Desktop Navigation - Crisp with Animated Gradient Underline */}
         <div className="hidden lg:flex items-center gap-8">
           {navItems.slice(1).map((item) => (
             <button
               key={item.id}
               onClick={() => scrollToSection(item.id)}
-              className={`text-sm font-medium transition-all duration-300 relative group ${
+              className={`text-sm font-medium transition-all duration-300 relative group pb-1 ${
                 activeSection === item.id
-                  ? 'text-[#EDE9FE]'
-                  : 'text-[#9D97B5] hover:text-[#EDE9FE]'
+                  ? 'text-[#EDE9FE] font-semibold'
+                  : 'text-[#C4B5D5] hover:text-[#EDE9FE]'
               }`}
             >
               {item.label}
-              {/* Animated Gradient/Coral Underline */}
+              {/* Animated Gradient Underline - Draws in left-to-right */}
               <span 
-                className={`absolute -bottom-1 left-0 h-0.5 bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] transition-all duration-300 ${
+                className={`absolute -bottom-0.5 left-0 h-[2px] bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] transition-all duration-500 ease-out ${
                   activeSection === item.id 
-                    ? 'w-full' 
-                    : 'w-0 group-hover:w-full'
+                    ? 'w-full opacity-100' 
+                    : 'w-0 group-hover:w-full opacity-0 group-hover:opacity-100'
                 }`}
+                style={{
+                  transformOrigin: 'left'
+                }}
               />
             </button>
           ))}
         </div>
 
-        {/* CTA Button - Coral Accent */}
+        {/* CTA Button - Gradient with Depth & Glow */}
         <button
           onClick={onContactClick}
-          className="hidden lg:block px-6 py-2.5 bg-[#FF5C39] text-white rounded-full font-medium text-sm hover:bg-[#E54D2E] transition-all duration-300 hover:shadow-lg hover:shadow-[#FF5C39]/30 hover:-translate-y-0.5"
+          className="hidden lg:block relative px-6 py-2.5 rounded-full font-semibold text-sm text-white overflow-hidden group transition-all duration-300 hover:scale-105"
+          style={{
+            background: 'linear-gradient(135deg, #FF5C39 0%, #E54D2E 50%, #C026D3 100%)',
+            boxShadow: '0 4px 15px rgba(255, 92, 57, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2)'
+          }}
         >
-          Let&rsquo;s talk
+          <span className="relative z-10">Let&rsquo;s talk</span>
+          {/* Animated gradient glow on hover */}
+          <span 
+            className="absolute inset-0 bg-gradient-to-r from-[#FF5C39] via-[#C026D3] to-[#7C3AED] opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-md"
+            style={{ transform: 'scale(1.1)' }}
+          />
+          {/* Gradient shift on hover */}
+          <span 
+            className="absolute inset-0 bg-gradient-to-r from-[#7C3AED] via-[#FF5C39] to-[#C026D3] opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-full"
+          />
         </button>
 
         {/* Mobile Menu Button */}
