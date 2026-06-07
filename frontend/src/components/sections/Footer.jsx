@@ -145,10 +145,10 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#7C3AED]/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-[#9D97B5] text-sm">
-            © 2026 <span className="text-[#EDE9FE] font-semibold">Maheen Kehkasha</span>. All rights reserved.
+            © 2025 <span className="text-[#EDE9FE] font-semibold">Maheen Kehkasha</span>. All rights reserved.
           </p>
-          <p className="text-[#9D97B5]/60 text-xs">
-            Crafted with ❤️ in Bengaluru
+          <p className="text-[#9D97B5] text-sm">
+            Designed & built by <span className="text-[#EDE9FE] font-semibold">Maheen Kehkasha</span>
           </p>
         </div>
       </div>

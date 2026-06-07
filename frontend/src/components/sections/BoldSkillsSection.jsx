@@ -107,7 +107,11 @@ const BoldSkillsSection = () => {
             {alsoStrongSkills.map((skill, index) => (
               <motion.span
                 key={skill.name}
-                className="px-6 py-3 bg-[#1A1430] text-[#9D97B5] rounded-full border border-[#7C3AED]/20 hover:text-[#EDE9FE] hover:border-[#FF5C39] hover:bg-[#FF5C39]/10 transition-all duration-300 font-medium text-lg"
+                className="relative px-5 py-2.5 text-[#9D97B5] rounded-full font-medium text-base overflow-hidden group transition-all duration-300"
+                style={{
+                  background: 'linear-gradient(#1A1430 0 0) padding-box, linear-gradient(135deg, #7C3AED80, #C026D380) border-box',
+                  border: '2px solid transparent'
+                }}
                 // eslint-disable-next-line react-hooks/exhaustive-deps
                 variants={{
                   hidden: { 
@@ -127,9 +131,12 @@ const BoldSkillsSection = () => {
                     }
                   }
                 }}
-                whileHover={{ scale: 1.15, rotate: Math.random() * 10 - 5 }}
+                whileHover={{ scale: 1.12, rotate: Math.random() * 10 - 5 }}
               >
-                {skill.name}
+                {/* Gradient glow fill on hover */}
+                <span className="absolute inset-0 rounded-full bg-gradient-to-r from-[#7C3AED]/0 via-[#C026D3]/30 to-[#7C3AED]/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                
+                <span className="relative z-10 group-hover:text-[#EDE9FE] transition-colors duration-300">{skill.name}</span>
               </motion.span>
             ))}
           </motion.div>
