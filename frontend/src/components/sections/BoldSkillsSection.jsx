@@ -24,7 +24,7 @@ const BoldSkillsSection = () => {
           What I bring
         </motion.h2>
         
-        {/* Core Skills - Animated Marquee */}
+        {/* Core Skills - Animated Marquee with Edge Fades */}
         <div className="mb-16">
           <motion.h3
             className="text-2xl font-bold text-[#EDE9FE] mb-8 text-center"
@@ -35,27 +35,27 @@ const BoldSkillsSection = () => {
             Core
           </motion.h3>
           
-          <div className="relative">
-            {/* Animated Marquee */}
+          <div className="relative overflow-hidden px-4">
+            {/* Animated Marquee with Padding */}
             <motion.div
               className="flex gap-6 whitespace-nowrap"
               animate={{
-                x: [0, -1000],
+                x: [0, -1200],
               }}
               transition={{
                 x: {
                   repeat: Infinity,
                   repeatType: "loop",
-                  duration: 25,
+                  duration: 30,
                   ease: "linear",
                 },
               }}
             >
-              {/* Duplicate for seamless loop */}
-              {[...coreSkills, ...coreSkills, ...coreSkills].map((skill, index) => (
+              {/* Triple for seamless loop with proper spacing */}
+              {[...coreSkills, ...coreSkills, ...coreSkills, ...coreSkills].map((skill, index) => (
                 <motion.div
                   key={`${skill.name}-${index}`}
-                  className="px-8 py-4 bg-gradient-to-r from-[#7C3AED] to-[#C026D3] text-white rounded-full border-2 border-[#FF5C39]/30 font-bold text-xl shadow-lg inline-block"
+                  className="px-8 py-4 bg-gradient-to-r from-[#7C3AED] to-[#C026D3] text-white rounded-full border-2 border-[#FF5C39]/30 font-bold text-xl shadow-lg inline-block flex-shrink-0"
                   whileHover={{ scale: 1.1, rotate: 5 }}
                   style={{ fontFamily: 'Clash Display, Inter, sans-serif' }}
                 >
@@ -64,9 +64,9 @@ const BoldSkillsSection = () => {
               ))}
             </motion.div>
             
-            {/* Gradient Fade on Edges */}
-            <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-[#0E0B1F] to-transparent pointer-events-none" />
-            <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-[#0E0B1F] to-transparent pointer-events-none" />
+            {/* Gradient Fade Masks on Edges - Wider and Softer */}
+            <div className="absolute inset-y-0 left-0 w-48 bg-gradient-to-r from-[#0E0B1F] via-[#0E0B1F]/80 to-transparent pointer-events-none z-10" />
+            <div className="absolute inset-y-0 right-0 w-48 bg-gradient-to-l from-[#0E0B1F] via-[#0E0B1F]/80 to-transparent pointer-events-none z-10" />
           </div>
         </div>
         

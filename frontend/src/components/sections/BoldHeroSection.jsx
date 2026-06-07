@@ -40,9 +40,9 @@ const BoldHeroSection = ({ scrollToSection }) => {
       <BoldSignalField />
       
       <div className="relative z-10 text-center max-w-5xl mx-auto">
-        {/* Hero Name - Word by Word with Animated Gradient */}
+        {/* Hero Name - Word by Word with Animated Gradient & Pulsing Glow */}
         <motion.h1
-          className="mb-8"
+          className="mb-8 gradient-text gradient-text-glow"
           variants={containerVariants}
           initial="hidden"
           animate="visible"
