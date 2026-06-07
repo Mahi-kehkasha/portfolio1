@@ -20,16 +20,6 @@ const BoldServicesSection = () => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
   const [hoveredCard, setHoveredCard] = useState(null);
 
-  // Bento grid with varied sizes
-  const gridSizes = [
-    'md:col-span-2 md:row-span-2', // Large - Web Development
-    'md:col-span-1 md:row-span-1', // Small - SEO
-    'md:col-span-1 md:row-span-1', // Small - Social Media
-    'md:col-span-1 md:row-span-2', // Tall - Meta Ads
-    'md:col-span-2 md:row-span-1', // Wide - Design
-    'md:col-span-1 md:row-span-1'  // Small - Technical
-  ];
-
   return (
     <section id="services" className="py-32 px-6 relative">
       <div className="section-watermark" style={{ top: '5%', left: '-5%' }}>03</div>
@@ -45,8 +35,8 @@ const BoldServicesSection = () => {
           What I do
         </motion.h2>
         
-        {/* Bento Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-3 gap-6">
+        {/* Clean Even Grid - 3 columns desktop, 2 tablet, 1 mobile */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service, index) => {
             const Icon = iconMap[service.icon];
             const tags = serviceTags[service.id] || [];
@@ -54,7 +44,7 @@ const BoldServicesSection = () => {
             return (
               <motion.div
                 key={service.id}
-                className={`${gridSizes[index]} relative overflow-hidden`}
+                className="relative overflow-hidden h-full"
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={inView ? { opacity: 1, scale: 1 } : {}}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
@@ -62,7 +52,7 @@ const BoldServicesSection = () => {
                 onMouseLeave={() => setHoveredCard(null)}
               >
                 <motion.div
-                  className="p-8 bg-[#1A1430] border-2 border-[#7C3AED]/20 rounded-3xl transition-all duration-300 relative group flex flex-col"
+                  className="h-full p-8 bg-[#1A1430] border-2 border-[#7C3AED]/20 rounded-3xl transition-all duration-300 relative group flex flex-col"
                   style={{
                     transformStyle: 'preserve-3d',
                   }}
