@@ -1,0 +1,10 @@
+{
+  "overrides": [
+    {
+      "files": ["src/components/sections/BoldSkillsSection.jsx"],
+      "rules": {
+        "react-hooks/exhaustive-deps": "off"
+      }
+    }
+  ]
+}

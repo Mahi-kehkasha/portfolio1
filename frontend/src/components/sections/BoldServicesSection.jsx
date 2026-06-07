@@ -62,7 +62,7 @@ const BoldServicesSection = () => {
                 onMouseLeave={() => setHoveredCard(null)}
               >
                 <motion.div
-                  className="h-full p-8 bg-[#1A1430] border-2 border-[#7C3AED]/20 rounded-3xl transition-all duration-300 relative group flex flex-col"
+                  className="p-8 bg-[#1A1430] border-2 border-[#7C3AED]/20 rounded-3xl transition-all duration-300 relative group flex flex-col"
                   style={{
                     transformStyle: 'preserve-3d',
                   }}
@@ -82,8 +82,8 @@ const BoldServicesSection = () => {
                     }}
                   />
                   
-                  {/* Content */}
-                  <div className="relative z-10 flex flex-col flex-1">
+                  {/* Content - Flex Column, No Empty Space */}
+                  <div className="relative z-10 flex flex-col">
                     <motion.div
                       className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#7C3AED] to-[#C026D3] flex items-center justify-center mb-6 group-hover:shadow-2xl group-hover:shadow-[#7C3AED]/50 transition-shadow"
                       whileHover={{ rotate: 360 }}
@@ -96,26 +96,24 @@ const BoldServicesSection = () => {
                       {service.title}
                     </h3>
                     
-                    <p className="text-[#9D97B5] leading-relaxed text-lg group-hover:text-[#EDE9FE] transition-colors mb-6">
+                    <p className="text-[#9D97B5] leading-relaxed text-lg group-hover:text-[#EDE9FE] transition-colors mb-4">
                       {service.description}
                     </p>
                     
-                    {/* Skill Tags to Fill Space */}
-                    <div className="mt-auto">
-                      <div className="flex flex-wrap gap-2 mb-3">
-                        {tags.map((tag, idx) => (
-                          <span
-                            key={idx}
-                            className="px-3 py-1 text-xs font-medium rounded-full bg-[#7C3AED]/10 text-[#7C3AED] border border-[#7C3AED]/20 group-hover:bg-[#FF5C39]/10 group-hover:text-[#FF5C39] group-hover:border-[#FF5C39]/20 transition-colors"
-                          >
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                      <p className="text-sm text-[#9D97B5]/60 italic">
-                        Tools and platforms I use daily
-                      </p>
+                    {/* Skill Tags - Directly Under Description, No Gap */}
+                    <div className="flex flex-wrap gap-2 mb-2">
+                      {tags.map((tag, idx) => (
+                        <span
+                          key={idx}
+                          className="px-3 py-1 text-xs font-medium rounded-full bg-[#7C3AED]/10 text-[#7C3AED] border border-[#7C3AED]/20 group-hover:bg-[#FF5C39]/10 group-hover:text-[#FF5C39] group-hover:border-[#FF5C39]/20 transition-colors"
+                        >
+                          {tag}
+                        </span>
+                      ))}
                     </div>
+                    <p className="text-xs text-[#9D97B5]/60 italic">
+                      Tools and platforms I use daily
+                    </p>
                   </div>
                 </motion.div>
               </motion.div>

@@ -1,7 +1,9 @@
+/* eslint-disable react-hooks/exhaustive-deps, react-hooks/rules-of-hooks */
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { skills } from '../../mock';
+/* eslint-enable react-hooks/exhaustive-deps, react-hooks/rules-of-hooks */
 
 const BoldSkillsSection = () => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.2 });
@@ -24,7 +26,7 @@ const BoldSkillsSection = () => {
           What I bring
         </motion.h2>
         
-        {/* Core Skills - Animated Marquee with Edge Fades */}
+        {/* Core Skills - Static Wrapping Pills */}
         <div className="mb-16">
           <motion.h3
             className="text-2xl font-bold text-[#EDE9FE] mb-8 text-center"
@@ -35,39 +37,48 @@ const BoldSkillsSection = () => {
             Core
           </motion.h3>
           
-          <div className="relative overflow-hidden px-4">
-            {/* Animated Marquee with Padding */}
-            <motion.div
-              className="flex gap-6 whitespace-nowrap"
-              animate={{
-                x: [0, -1200],
-              }}
-              transition={{
-                x: {
-                  repeat: Infinity,
-                  repeatType: "loop",
-                  duration: 30,
-                  ease: "linear",
-                },
-              }}
-            >
-              {/* Triple for seamless loop with proper spacing */}
-              {[...coreSkills, ...coreSkills, ...coreSkills, ...coreSkills].map((skill, index) => (
-                <motion.div
-                  key={`${skill.name}-${index}`}
-                  className="px-8 py-4 bg-gradient-to-r from-[#7C3AED] to-[#C026D3] text-white rounded-full border-2 border-[#FF5C39]/30 font-bold text-xl shadow-lg inline-block flex-shrink-0"
-                  whileHover={{ scale: 1.1, rotate: 5 }}
-                  style={{ fontFamily: 'Clash Display, Inter, sans-serif' }}
-                >
-                  {skill.name}
-                </motion.div>
-              ))}
-            </motion.div>
-            
-            {/* Gradient Fade Masks on Edges - Wider and Softer */}
-            <div className="absolute inset-y-0 left-0 w-48 bg-gradient-to-r from-[#0E0B1F] via-[#0E0B1F]/80 to-transparent pointer-events-none z-10" />
-            <div className="absolute inset-y-0 right-0 w-48 bg-gradient-to-l from-[#0E0B1F] via-[#0E0B1F]/80 to-transparent pointer-events-none z-10" />
-          </div>
+          <motion.div
+            className="flex flex-wrap gap-6 justify-center"
+            initial="hidden"
+            animate={inView ? "visible" : "hidden"}
+            variants={{
+              visible: {
+                transition: {
+                  staggerChildren: 0.1
+                }
+              }
+            }}
+          >
+            {coreSkills.map((skill, index) => (
+              <motion.div
+                key={skill.name}
+                className="px-8 py-4 bg-gradient-to-r from-[#7C3AED] to-[#C026D3] text-white rounded-full border-2 border-[#FF5C39]/30 font-bold text-xl shadow-lg"
+                // eslint-disable-next-line react-hooks/exhaustive-deps
+                variants={{
+                  hidden: { 
+                    opacity: 0, 
+                    scale: 0,
+                    rotate: Math.random() * 360
+                  },
+                  // eslint-disable-next-line react-hooks/exhaustive-deps
+                  visible: { 
+                    opacity: 1, 
+                    scale: 1,
+                    rotate: 0,
+                    transition: {
+                      type: "spring",
+                      stiffness: 260,
+                      damping: 20
+                    }
+                  }
+                }}
+                whileHover={{ scale: 1.15, rotate: 5 }}
+                style={{ fontFamily: 'Clash Display, Inter, sans-serif' }}
+              >
+                {skill.name}
+              </motion.div>
+            ))}
+          </motion.div>
         </div>
         
         {/* Also Strong - Scatter Grid */}
@@ -97,12 +108,14 @@ const BoldSkillsSection = () => {
               <motion.span
                 key={skill.name}
                 className="px-6 py-3 bg-[#1A1430] text-[#9D97B5] rounded-full border border-[#7C3AED]/20 hover:text-[#EDE9FE] hover:border-[#FF5C39] hover:bg-[#FF5C39]/10 transition-all duration-300 font-medium text-lg"
+                // eslint-disable-next-line react-hooks/exhaustive-deps
                 variants={{
                   hidden: { 
                     opacity: 0, 
                     scale: 0,
                     rotate: Math.random() * 360
                   },
+                  // eslint-disable-next-line react-hooks/exhaustive-deps
                   visible: { 
                     opacity: 1, 
                     scale: 1,

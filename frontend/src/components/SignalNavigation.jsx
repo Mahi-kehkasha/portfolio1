@@ -56,35 +56,44 @@ const Navigation = ({ onContactClick }) => {
 
   return (
     <nav 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled 
-          ? 'bg-[#0E0B1F]/90 backdrop-blur-xl border-b border-[#7C3AED]/10' 
+          ? 'bg-[#0E0B1F]/70 backdrop-blur-xl border-b border-[#7C3AED]/20 shadow-lg shadow-[#7C3AED]/5' 
           : 'bg-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        {/* MK Monogram Logo */}
+        {/* MK Monogram Logo - Gradient with Glow on Hover */}
         <button
           onClick={() => scrollToSection('home')}
-          className="text-2xl font-bold text-[#EDE9FE] hover:text-[#7C3AED] transition-colors"
-          style={{ fontFamily: 'Geist, Inter, sans-serif' }}
+          className="text-2xl font-bold bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] bg-clip-text text-transparent hover:drop-shadow-[0_0_12px_rgba(124,58,237,0.8)] transition-all duration-300 relative group"
+          style={{ fontFamily: 'Clash Display, Inter, sans-serif' }}
         >
           MK
+          <span className="absolute inset-0 opacity-0 group-hover:opacity-100 blur-xl bg-gradient-to-r from-[#7C3AED] to-[#C026D3] rounded-full transition-opacity duration-300 -z-10" />
         </button>
 
-        {/* Desktop Navigation */}
+        {/* Desktop Navigation - Animated Gradient Underline & Scroll-Spy */}
         <div className="hidden lg:flex items-center gap-8">
           {navItems.slice(1).map((item) => (
             <button
               key={item.id}
               onClick={() => scrollToSection(item.id)}
-              className={`text-sm font-medium transition-all duration-300 ${
+              className={`text-sm font-medium transition-all duration-300 relative group ${
                 activeSection === item.id
-                  ? 'text-[#7C3AED]'
+                  ? 'text-[#EDE9FE]'
                   : 'text-[#9D97B5] hover:text-[#EDE9FE]'
               }`}
             >
               {item.label}
+              {/* Animated Gradient/Coral Underline */}
+              <span 
+                className={`absolute -bottom-1 left-0 h-0.5 bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] transition-all duration-300 ${
+                  activeSection === item.id 
+                    ? 'w-full' 
+                    : 'w-0 group-hover:w-full'
+                }`}
+              />
             </button>
           ))}
         </div>
@@ -94,7 +103,7 @@ const Navigation = ({ onContactClick }) => {
           onClick={onContactClick}
           className="hidden lg:block px-6 py-2.5 bg-[#FF5C39] text-white rounded-full font-medium text-sm hover:bg-[#E54D2E] transition-all duration-300 hover:shadow-lg hover:shadow-[#FF5C39]/30 hover:-translate-y-0.5"
         >
-          Let's talk
+          Let&rsquo;s talk
         </button>
 
         {/* Mobile Menu Button */}
@@ -116,8 +125,8 @@ const Navigation = ({ onContactClick }) => {
             onClick={() => setIsMobileMenuOpen(false)}
           />
           
-          {/* Menu Panel */}
-          <div className="fixed top-[72px] right-0 bottom-0 w-[280px] bg-[#1A1430] border-l border-[#7C3AED]/10 z-40 lg:hidden overflow-y-auto">
+          {/* Menu Panel - Glassmorphism with Slide/Fade */}
+          <div className="fixed top-[72px] right-0 bottom-0 w-[280px] bg-[#1A1430]/90 backdrop-blur-xl border-l border-[#7C3AED]/20 z-40 lg:hidden overflow-y-auto shadow-2xl shadow-[#7C3AED]/10 animate-slideInRight">
             <div className="flex flex-col gap-2 p-6">
               {navItems.map((item) => (
                 <button
@@ -125,7 +134,7 @@ const Navigation = ({ onContactClick }) => {
                   onClick={() => scrollToSection(item.id)}
                   className={`text-left px-4 py-3 rounded-lg transition-all duration-300 ${
                     activeSection === item.id
-                      ? 'bg-[#7C3AED]/20 text-[#7C3AED] font-semibold'
+                      ? 'bg-gradient-to-r from-[#7C3AED]/30 to-[#C026D3]/30 text-[#EDE9FE] font-semibold border border-[#FF5C39]/30'
                       : 'text-[#9D97B5] hover:bg-[#7C3AED]/10 hover:text-[#EDE9FE]'
                   }`}
                 >
@@ -139,9 +148,9 @@ const Navigation = ({ onContactClick }) => {
                   onContactClick();
                   setIsMobileMenuOpen(false);
                 }}
-                className="mt-4 px-6 py-3 bg-[#FF5C39] text-white rounded-lg font-semibold hover:bg-[#E54D2E] transition-all duration-300 text-center"
+                className="mt-4 px-6 py-3 bg-gradient-to-r from-[#FF5C39] to-[#E54D2E] text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-[#FF5C39]/40 transition-all duration-300 text-center"
               >
-                Let's talk
+                Let&rsquo;s talk
               </button>
             </div>
           </div>
