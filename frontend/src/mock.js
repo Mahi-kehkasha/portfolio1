@@ -144,6 +144,7 @@ export const workExperience = [
     position: "Digital Marketer",
     duration: "2026 – Present",
     location: "Bengaluru, India",
+    current: true,
     website: "",
     responsibilities: [
       "Develop and implement digital marketing strategies aligned with business goals.",
@@ -153,6 +154,24 @@ export const workExperience = [
       "Monitor website performance and user behavior with analytics tools.",
       "Collaborate with design and content teams on high-performing marketing assets.",
       "Track KPIs and deliver performance reports with actionable insights."
+    ],
+    color: "#7C3AED"
+  },
+  {
+    id: 2,
+    company: "Aril BuilderBro LLP",
+    position: "Digital Marketing Executive",
+    duration: "January 2025 – December 2025",
+    location: "Bengaluru, India",
+    current: false,
+    website: "builderbro.construction",
+    responsibilities: [
+      "Managed the company website using WordPress including content updates, landing pages, and SEO improvements.",
+      "Implemented on-page SEO strategies such as keyword optimization, meta tags, and internal linking to improve search rankings.",
+      "Planned and executed Facebook and Instagram ad campaigns to generate leads for construction services.",
+      "Optimized website performance including page speed, mobile responsiveness, and UI improvements.",
+      "Created and published marketing content and social media creatives to improve brand visibility.",
+      "Monitored campaign performance using Google Analytics and Meta Ads Manager to improve conversions and ROI."
     ],
     color: "#7C3AED"
   }
