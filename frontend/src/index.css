@@ -2,21 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Signal Design System - Maheen Kehkasha Portfolio */
+/* Import Clash Display from Fontshare */
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap');
+
+/* Signal Design System - Bold Gen-Z Creative */
 
 :root {
   /* Color System */
   --base: #0E0B1F;        /* Midnight Plum - page bg */
   --surface: #1A1430;     /* Deep Indigo - cards/sections */
   --primary: #7C3AED;     /* Electric Violet - brand, links, primary btn */
-  --gradient-end: #C026D3;/* Magenta - hero name gradient ONLY */
-  --accent: #FF5C39;      /* Coral - main CTA / hover, used sparingly */
+  --gradient-end: #C026D3;/* Magenta - gradient pair */
+  --accent: #FF5C39;      /* Coral - CTAs, all hovers, used boldly */
   --signal: #22D3A5;      /* Mint - stats & proof numbers ONLY */
   --heading: #EDE9FE;     /* Soft Lilac - headings */
   --body: #9D97B5;        /* Muted Mauve - body text */
   
   /* Typography */
-  --font-display: 'Geist', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Clash Display', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
@@ -40,24 +43,40 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  position: relative;
+}
+
+/* Film Grain Overlay */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  z-index: 9999;
+  mix-blend-mode: overlay;
 }
 
 /* Typography System */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   color: var(--heading);
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
 }
 
 h1 {
-  font-size: clamp(3rem, 8vw, 7rem);
+  font-size: clamp(3.5rem, 10vw, 8rem);
   font-weight: 700;
 }
 
 h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
   font-weight: 600;
 }
 
@@ -67,105 +86,167 @@ p {
   line-height: 1.7;
 }
 
-/* Gradient Text - Hero Name Only */
+/* Animated Gradient Text - Hero Name & Key Headings */
 .gradient-text {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--gradient-end) 100%);
+  background: linear-gradient(90deg, var(--primary) 0%, var(--gradient-end) 50%, var(--accent) 100%);
+  background-size: 200% 100%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  animation: gradientShift 8s ease-in-out infinite;
 }
 
-/* Glass Card - Light Glassmorphism */
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Glass Card - Light Glassmorphism (Projects + Testimonials Only) */
 .glass-card {
   background: rgba(26, 20, 48, 0.4);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 0.5px solid rgba(124, 58, 237, 0.1);
-  border-radius: 16px;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(124, 58, 237, 0.15);
+  border-radius: 20px;
+  box-shadow: 
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.03),
+    0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
-/* Button Styles */
+/* Button Styles with Magnetic Effect */
 .btn-primary {
-  background: var(--primary);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--gradient-end) 100%);
   color: white;
-  padding: 0.875rem 1.75rem;
+  padding: 1rem 2rem;
   border-radius: 9999px;
-  font-weight: 500;
-  font-size: 1rem;
+  font-weight: 600;
+  font-size: 1.0625rem;
   border: none;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
 }
 
 .btn-primary:hover {
-  background: #6D28D9;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.3);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(124, 58, 237, 0.4), 0 0 60px rgba(255, 92, 57, 0.3);
 }
 
 .btn-accent {
   background: transparent;
   color: var(--accent);
-  padding: 0.875rem 1.75rem;
+  padding: 1rem 2rem;
   border-radius: 9999px;
-  font-weight: 500;
-  font-size: 1rem;
-  border: 1.5px solid var(--accent);
+  font-weight: 600;
+  font-size: 1.0625rem;
+  border: 2px solid var(--accent);
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
 }
 
 .btn-accent:hover {
   background: var(--accent);
   color: white;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(255, 92, 57, 0.3);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(255, 92, 57, 0.5);
+}
+
+/* 3D Tilt Card Effect */
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease-out;
+}
+
+.card-3d:hover {
+  transform: perspective(1000px) rotateX(var(--rotate-x, 0deg)) rotateY(var(--rotate-y, 0deg)) scale(1.02);
+  box-shadow: 0 20px 60px rgba(124, 58, 237, 0.3), 0 0 80px rgba(255, 92, 57, 0.2);
+}
+
+/* Custom Cursor (Desktop Only) */
+@media (min-width: 1024px) {
+  .custom-cursor {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 10000;
+    mix-blend-mode: screen;
+    transition: transform 0.15s ease-out;
+  }
+  
+  .custom-cursor-trail {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--accent);
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.5;
+    transition: transform 0.2s ease-out;
+  }
+}
+
+/* Section Watermark Numbers */
+.section-watermark {
+  position: absolute;
+  font-size: clamp(8rem, 20vw, 16rem);
+  font-weight: 700;
+  color: var(--surface);
+  opacity: 0.05;
+  z-index: 0;
+  user-select: none;
+  pointer-events: none;
 }
 
 /* Section Spacing */
 section {
-  padding: 6rem 1.5rem;
-  max-width: 1200px;
+  padding: 8rem 1.5rem;
+  max-width: 1400px;
   margin: 0 auto;
+  position: relative;
 }
 
 @media (max-width: 768px) {
   section {
-    padding: 4rem 1.25rem;
+    padding: 5rem 1.25rem;
   }
 }
 
 /* Smooth Scroll Padding for Sticky Nav */
 html {
-  scroll-padding-top: 80px;
+  scroll-padding-top: 100px;
 }
 
 /* Signal Accent - Stats & Numbers */
 .signal-accent {
   color: var(--signal);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 /* Focus Visible Styles */
 *:focus-visible {
   outline: 2px solid var(--primary);
-  outline-offset: 2px;
+  outline-offset: 3px;
 }
 
 /* Selection */
 ::selection {
-  background-color: var(--primary);
+  background-color: var(--accent);
   color: white;
 }
 
 ::-moz-selection {
-  background-color: var(--primary);
+  background-color: var(--accent);
   color: white;
 }
 
 /* Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 10px;
 }
 
 ::-webkit-scrollbar-track {
@@ -173,12 +254,29 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--primary);
-  border-radius: 4px;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--gradient-end) 100%);
+  border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #6D28D9;
+  background: var(--accent);
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .gradient-text {
+    animation: none;
+    background: var(--primary);
+  }
 }
 
 /* Animations */
