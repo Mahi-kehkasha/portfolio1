@@ -67,54 +67,79 @@ const Navigation = ({ onContactClick }) => {
       }}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        {/* MK Monogram Logo - Gradient with Glow on Hover */}
+        {/* MK Logo - Animated Gradient Shift with Pulsing Accent */}
         <button
           onClick={() => scrollToSection('home')}
-          className="text-2xl font-bold bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] bg-clip-text text-transparent hover:drop-shadow-[0_0_12px_rgba(124,58,237,0.8)] transition-all duration-300 relative group"
+          className="text-2xl font-bold relative group"
           style={{ fontFamily: 'Clash Display, Inter, sans-serif' }}
         >
-          MK
+          <span 
+            className="bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] bg-clip-text text-transparent"
+            style={{
+              backgroundSize: '200% auto',
+              animation: 'gradientShift 8s ease-in-out infinite'
+            }}
+          >
+            MK
+          </span>
+          {/* Pulsing accent dot */}
+          <span 
+            className="absolute -top-1 -right-1 w-2 h-2 bg-[#FF5C39] rounded-full"
+            style={{
+              animation: 'pulse 2s ease-in-out infinite',
+              boxShadow: '0 0 8px rgba(255, 92, 57, 0.6)'
+            }}
+          />
           <span className="absolute inset-0 opacity-0 group-hover:opacity-100 blur-xl bg-gradient-to-r from-[#7C3AED] to-[#C026D3] rounded-full transition-opacity duration-300 -z-10" />
         </button>
 
-        {/* Desktop Navigation - Crisp with Animated Gradient Underline */}
-        <div className="hidden lg:flex items-center gap-8">
+        {/* Desktop Navigation - Pill Container with Active State */}
+        <div className="hidden lg:flex items-center px-2 py-2 bg-[#1A1430]/60 backdrop-blur-xl rounded-full border border-[#7C3AED]/20">
           {navItems.slice(1).map((item) => (
             <button
               key={item.id}
               onClick={() => scrollToSection(item.id)}
-              className={`text-sm font-medium transition-all duration-300 relative group pb-1 ${
+              className={`relative px-5 py-2 rounded-full text-base font-medium transition-all duration-300 ${
                 activeSection === item.id
-                  ? 'text-[#EDE9FE] font-semibold'
-                  : 'text-[#C4B5D5] hover:text-[#EDE9FE]'
+                  ? 'text-white'
+                  : 'text-[#C4B5D5] hover:text-white'
               }`}
             >
-              {item.label}
-              {/* Animated Gradient Underline - Draws in left-to-right */}
-              <span 
-                className={`absolute -bottom-0.5 left-0 h-[2px] bg-gradient-to-r from-[#7C3AED] via-[#C026D3] to-[#FF5C39] transition-all duration-500 ease-out ${
-                  activeSection === item.id 
-                    ? 'w-full opacity-100' 
-                    : 'w-0 group-hover:w-full opacity-0 group-hover:opacity-100'
-                }`}
-                style={{
-                  transformOrigin: 'left'
-                }}
-              />
+              {/* Active: Solid gradient pill background */}
+              {activeSection === item.id && (
+                <span 
+                  className="absolute inset-0 bg-gradient-to-r from-[#7C3AED] to-[#C026D3] rounded-full -z-10"
+                  style={{
+                    boxShadow: '0 4px 12px rgba(124, 58, 237, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2)'
+                  }}
+                />
+              )}
+              
+              {/* Hover: Soft gradient-tint pill background (for inactive links) */}
+              {activeSection !== item.id && (
+                <span className="absolute inset-0 bg-gradient-to-r from-[#7C3AED]/0 via-[#C026D3]/20 to-[#7C3AED]/0 opacity-0 group-hover:opacity-100 rounded-full transition-opacity duration-300 -z-10" />
+              )}
+              
+              <span className="relative z-10">{item.label}</span>
             </button>
           ))}
         </div>
 
-        {/* CTA Button - Gradient with Depth & Glow */}
+        {/* CTA Button - Gradient with Arrow Icon */}
         <button
           onClick={onContactClick}
-          className="hidden lg:block relative px-6 py-2.5 rounded-full font-semibold text-sm text-white overflow-hidden group transition-all duration-300 hover:scale-105"
+          className="hidden lg:flex items-center gap-2 relative px-6 py-2.5 rounded-full font-semibold text-sm text-white overflow-hidden group transition-all duration-300 hover:scale-105"
           style={{
             background: 'linear-gradient(135deg, #FF5C39 0%, #E54D2E 50%, #C026D3 100%)',
             boxShadow: '0 4px 15px rgba(255, 92, 57, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2)'
           }}
         >
           <span className="relative z-10">Let&rsquo;s talk</span>
+          {/* Arrow icon */}
+          <svg className="relative z-10 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+          
           {/* Animated gradient glow on hover */}
           <span 
             className="absolute inset-0 bg-gradient-to-r from-[#FF5C39] via-[#C026D3] to-[#7C3AED] opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-md"
