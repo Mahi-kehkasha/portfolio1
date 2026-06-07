@@ -1,66 +1,61 @@
-// Mock data for Maheen Kehkasha's Immersive 3D Portfolio
+// Mock data for Maheen Kehkasha's Portfolio
 
 export const personalInfo = {
   name: "Maheen Kehkasha",
   title: "Digital Marketer & Social Media Manager",
   location: "Bengaluru, India",
-  tagline: "I Build & Grow Digital Systems That Drive Results",
-  description: "I don't just build websites — I make them grow. Combining digital marketing strategy with social media management to create systems that convert.",
+  tagline: "I turn attention into revenue.",
+  description: "Digital marketing, SEO, and social media — built into systems that convert. Based in Bengaluru, working with brands everywhere.",
   primarySkill: "Digital Marketer",
   secondarySkill: "Social Media Manager",
   phone: "+91 7899275871",
   email: "connectmaheenk@gmail.com",
-  experience: "1+ Years"
+  experience: "1+ Years",
+  whatsappLink: "https://wa.me/917899275871"
 };
 
 export const services = [
   {
     id: 1,
-    title: "Website Development",
-    description: "Custom MERN stack applications and WordPress sites that convert",
-    icon: "browser",
-    color: "#6C4DF6",
-    shape: "box"
+    title: "Web Development",
+    description: "MERN & WordPress sites built to convert, not just look good.",
+    icon: "Code",
+    color: "#7C3AED"
   },
   {
     id: 2,
-    title: "SEO Optimization",
-    description: "Data-driven SEO strategies that rank and drive organic traffic",
-    icon: "graph",
-    color: "#9D7BFF",
-    shape: "pyramid"
+    title: "SEO",
+    description: "Data-driven strategies that earn rankings and traffic that actually buys.",
+    icon: "TrendingUp",
+    color: "#7C3AED"
   },
   {
     id: 3,
-    title: "Social Media Marketing",
-    description: "Engaging campaigns that build communities and drive engagement",
-    icon: "network",
-    color: "#C6B6FF",
-    shape: "sphere"
+    title: "Social Media",
+    description: "Campaigns that build communities, not just follower counts.",
+    icon: "Share2",
+    color: "#7C3AED"
   },
   {
     id: 4,
     title: "Meta Ads",
-    description: "High-ROI advertising campaigns on Facebook & Instagram",
-    icon: "target",
-    color: "#6C4DF6",
-    shape: "torus"
+    description: "Facebook & Instagram campaigns engineered for ROI.",
+    icon: "Target",
+    color: "#7C3AED"
   },
   {
     id: 5,
     title: "Design & Branding",
-    description: "Visual identity that communicates and converts",
-    icon: "palette",
-    color: "#9D7BFF",
-    shape: "octahedron"
+    description: "Visual identity that communicates and converts.",
+    icon: "Palette",
+    color: "#7C3AED"
   },
   {
     id: 6,
     title: "Technical Setup",
-    description: "Domain, hosting, email, and infrastructure management",
-    icon: "server",
-    color: "#C6B6FF",
-    shape: "cylinder"
+    description: "Domains, hosting, email, infrastructure — fully handled.",
+    icon: "Server",
+    color: "#7C3AED"
   }
 ];
 
@@ -68,56 +63,51 @@ export const projects = [
   {
     id: 1,
     name: "Builder Bro",
-    url: "builderbro.construction",
+    url: "https://builderbro.construction",
     category: "Construction",
-    problem: "Low online visibility, no digital presence",
-    strategy: "SEO-optimized website + local targeting",
-    result: "Successfully established strong online presence with improved search rankings",
-    color: "#6C4DF6",
+    challenge: "Zero visibility",
+    approach: "SEO site + local targeting",
+    outcome: "Established strong search presence and a steady inbound lead channel",
     image: "https://customer-assets.emergentagent.com/job_digital-maheen/artifacts/4ou14bgk_builderbro.png"
   },
   {
     id: 2,
     name: "Innovative Facades",
-    url: "innovativefacades.com",
+    url: "https://innovativefacades.com",
     category: "Architecture",
-    problem: "Needed modern portfolio showcase",
-    strategy: "Image-rich portfolio site with fast loading",
-    result: "Enhanced professional image with better client engagement",
-    color: "#9D7BFF",
+    challenge: "No showcase",
+    approach: "Image-rich, fast portfolio",
+    outcome: "Sharper professional image, stronger engagement",
     image: "https://customer-assets.emergentagent.com/job_digital-maheen/artifacts/oqtndpg5_Screenshot%202026-04-13%20141305.png"
   },
   {
     id: 3,
     name: "The Leather Saga",
-    url: "theleathersaga.com",
+    url: "https://theleathersaga.com",
     category: "E-commerce",
-    problem: "Required premium online store for leather products",
-    strategy: "E-commerce platform with elegant design and smooth checkout",
-    result: "Launched successful online store with premium brand positioning",
-    color: "#C6B6FF",
+    challenge: "Needed premium store",
+    approach: "Elegant store + smooth checkout",
+    outcome: "Premium-positioned store that converts",
     image: "https://customer-assets.emergentagent.com/job_digital-maheen/artifacts/tsvor702_Screenshot%202026-04-13%20141418.png"
   },
   {
     id: 4,
     name: "Kavvi",
-    url: "kavvi.in",
+    url: "https://kavvi.in",
     category: "Lifestyle",
-    problem: "Needed digital presence for lifestyle brand",
-    strategy: "Modern website with engaging visuals and brand storytelling",
-    result: "Created compelling digital experience that resonates with target audience",
-    color: "#6C4DF6",
+    challenge: "No digital footprint",
+    approach: "Visual-led storytelling site",
+    outcome: "Experience that connects with its audience",
     image: "https://images.unsplash.com/photo-1590479773265-7464e5d48118?crop=entropy&cs=srgb&fm=jpg&q=85"
   },
   {
     id: 5,
     name: "Prajwal Constructions",
-    url: "prajwalconstructions.com",
+    url: "https://prajwalconstructions.com",
     category: "Construction",
-    problem: "Outdated website with poor user experience",
-    strategy: "Complete redesign with project galleries and inquiry system",
-    result: "Modernized digital presence with improved customer engagement",
-    color: "#9D7BFF",
+    challenge: "Dated UX",
+    approach: "Full redesign + galleries + inquiry system",
+    outcome: "Modernized presence, better engagement",
     image: "https://customer-assets.emergentagent.com/job_digital-maheen/artifacts/yaixisyn_Screenshot%202026-04-13%20141454.png"
   }
 ];
@@ -150,21 +140,21 @@ export const navItems = [
 export const workExperience = [
   {
     id: 1,
-    company: "Aril BuilderBro LLP",
-    position: "Digital Marketing Executive",
-    duration: "January 2025 – Present",
-    location: "Bengaluru",
-    website: "builderbro.construction",
+    company: "Sanz International",
+    position: "Digital Marketer",
+    duration: "2026 – Present",
+    location: "Bengaluru, India",
+    website: "",
     responsibilities: [
-      "Managed the company website builderbro.construction using WordPress including content updates, landing pages, and SEO improvements.",
-      "Implemented on-page SEO strategies such as keyword optimization, meta tags, image alt tags, and internal linking to improve search engine rankings.",
-      "Planned and executed Facebook and Instagram ad campaigns to generate leads for construction and real estate services.",
-      "Optimized website performance including page speed, mobile responsiveness, and UI improvements to enhance user experience.",
-      "Created and published marketing content, social media creatives, and promotional campaigns to improve brand visibility.",
-      "Monitored campaign performance using Google Analytics and Meta Ads Manager to improve conversion rates and ROI.",
-      "Collaborated with development and design teams to implement digital marketing strategies aligned with business goals."
+      "Develop and implement digital marketing strategies aligned with business goals.",
+      "Manage SEO — keyword research, on-page, technical SEO, and content planning.",
+      "Create and manage social campaigns that grow brand awareness and engagement.",
+      "Plan, launch, and optimize Meta Ads campaigns focused on leads and conversions.",
+      "Monitor website performance and user behavior with analytics tools.",
+      "Collaborate with design and content teams on high-performing marketing assets.",
+      "Track KPIs and deliver performance reports with actionable insights."
     ],
-    color: "#6C4DF6"
+    color: "#7C3AED"
   }
 ];
 
