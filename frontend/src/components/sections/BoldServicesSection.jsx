@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Code, TrendingUp, Share2, Target, Palette, Server } from 'lucide-react';
+import { Code, TrendingUp, Share2, Target, Palette, Server, Video } from 'lucide-react';
 import { services } from '../../mock';
 
-const iconMap = { Code, TrendingUp, Share2, Target, Palette, Server };
+const iconMap = { Code, TrendingUp, Share2, Target, Palette, Server, Video };
 
 // Skill tags for each service to fill cards properly
 const serviceTags = {
@@ -13,7 +13,8 @@ const serviceTags = {
   3: ['Instagram', 'Facebook', 'LinkedIn', 'Content Calendar'],
   4: ['Facebook Ads', 'Instagram Ads', 'Conversion Tracking', 'A/B Testing'],
   5: ['Figma', 'Brand Identity', 'Logo Design', 'Visual Strategy'],
-  6: ['Domain Setup', 'Hosting', 'Email Config', 'SSL & Security']
+  6: ['Domain Setup', 'Hosting', 'Email Config', 'SSL & Security'],
+  7: ['Reels', 'Short-Form Video', 'CapCut', 'DaVinci Resolve']
 };
 
 const BoldServicesSection = () => {
@@ -101,9 +102,23 @@ const BoldServicesSection = () => {
                         </span>
                       ))}
                     </div>
-                    <p className="text-xs text-[#9D97B5]/60 italic">
-                      Tools and platforms I use daily
-                    </p>
+                    
+                    {/* Video Editing: Link to Social Media projects */}
+                    {service.id === 7 ? (
+                      <p className="text-xs text-[#9D97B5]/60">
+                        See edits live on the{' '}
+                        <a 
+                          href="#social-media" 
+                          className="text-[#FF5C39] hover:text-[#C026D3] transition-colors underline"
+                        >
+                          social pages I manage →
+                        </a>
+                      </p>
+                    ) : (
+                      <p className="text-xs text-[#9D97B5]/60 italic">
+                        Tools and platforms I use daily
+                      </p>
+                    )}
                   </div>
                 </motion.div>
               </motion.div>

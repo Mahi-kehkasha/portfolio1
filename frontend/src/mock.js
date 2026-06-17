@@ -56,6 +56,13 @@ export const services = [
     description: "Domains, hosting, email, infrastructure — fully handled.",
     icon: "Server",
     color: "#7C3AED"
+  },
+  {
+    id: 7,
+    title: "Video Editing",
+    description: "Short-form reels and social video edited to stop the scroll and drive action.",
+    icon: "Video",
+    color: "#7C3AED"
   }
 ];
 
@@ -137,17 +144,6 @@ export const socialMediaClients = [
     linkedin: "#"
   },
   {
-    id: 2,
-    name: "Hear and Heal",
-    category: "Mental Health",
-    challenge: "Mental health support that needed an approachable, trustworthy social identity.",
-    approach: "Established a warm, credible content presence communicating accessible support.",
-    outcome: "A reassuring brand voice that makes reaching out feel safe.",
-    instagram: "https://www.instagram.com/hearandheal_blr/",
-    facebook: "#",
-    linkedin: "#"
-  },
-  {
     id: 3,
     name: "Nurture Cave",
     category: "Wellness",
@@ -188,12 +184,15 @@ export const skills = [
   { name: "Digital Marketing Strategy", category: "marketing", level: 90 },
   { name: "SEO", category: "marketing", level: 90 },
   { name: "Social Media Marketing", category: "marketing", level: 90 },
+  { name: "Video Editing", category: "creative", level: 88 },
   { name: "Content Creation", category: "marketing", level: 88 },
   { name: "Meta Ads", category: "marketing", level: 88 },
   { name: "Brand Building & Personal Branding", category: "marketing", level: 87 },
   { name: "Analytics", category: "marketing", level: 87 },
+  { name: "Reels Editing", category: "creative", level: 85 },
   { name: "Community Management", category: "marketing", level: 85 },
   { name: "Google Ads", category: "marketing", level: 85 },
+  { name: "Short-Form Video", category: "creative", level: 85 },
   { name: "Email Marketing", category: "marketing", level: 80 }
 ];
 
