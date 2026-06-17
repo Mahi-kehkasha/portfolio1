@@ -37,7 +37,7 @@ const Footer = () => {
             </p>
             <div className="flex gap-4">
               <motion.a
-                href="https://linkedin.com/in/maheen-kehkasha-8a6a9a245"
+                href="https://www.linkedin.com/in/maheen-kehkasha/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-[#1A1430] border border-[#7C3AED]/20 flex items-center justify-center text-[#9D97B5] hover:text-[#7C3AED] hover:border-[#7C3AED] hover:bg-[#7C3AED]/10 transition-all duration-300"
@@ -47,7 +47,7 @@ const Footer = () => {
                 <Linkedin size={18} />
               </motion.a>
               <motion.a
-                href="https://instagram.com/maheenkehkasha"
+                href="https://www.instagram.com/websbymahi/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-[#1A1430] border border-[#7C3AED]/20 flex items-center justify-center text-[#9D97B5] hover:text-[#C026D3] hover:border-[#C026D3] hover:bg-[#C026D3]/10 transition-all duration-300"

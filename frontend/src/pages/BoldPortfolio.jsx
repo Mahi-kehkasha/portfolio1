@@ -10,6 +10,7 @@ import BoldAboutSection from '../components/sections/BoldAboutSection';
 import BoldExperienceSection from '../components/sections/BoldExperienceSection';
 import BoldServicesSection from '../components/sections/BoldServicesSection';
 import BoldProjectsSection from '../components/sections/BoldProjectsSection';
+import BoldSocialMediaSection from '../components/sections/BoldSocialMediaSection';
 import BoldSkillsSection from '../components/sections/BoldSkillsSection';
 import BoldTestimonialsSection from '../components/sections/BoldTestimonialsSection';
 import BoldContactSection from '../components/sections/BoldContactSection';
@@ -128,6 +129,7 @@ const BoldPortfolio = () => {
         <BoldExperienceSection />
         <BoldServicesSection />
         <BoldProjectsSection />
+        <BoldSocialMediaSection />
         <BoldSkillsSection />
         <BoldTestimonialsSection />
         <BoldContactSection />

@@ -124,6 +124,64 @@ export const projects = [
   }
 ];
 
+export const socialMediaClients = [
+  {
+    id: 1,
+    name: "Sanz International",
+    category: "Education",
+    challenge: "A trusted guidance brand needed a social presence as honest as its service.",
+    approach: "Built a consistent content system positioning the brand around data-driven student guidance and free-session conversions.",
+    outcome: "A credible, conversion-focused presence that turns student uncertainty into booked consultations.",
+    instagram: "https://www.instagram.com/sanz_international/",
+    facebook: "#",
+    linkedin: "#"
+  },
+  {
+    id: 2,
+    name: "Hear and Heal",
+    category: "Mental Health",
+    challenge: "Mental health support that needed an approachable, trustworthy social identity.",
+    approach: "Established a warm, credible content presence communicating accessible support.",
+    outcome: "A reassuring brand voice that makes reaching out feel safe.",
+    instagram: "https://www.instagram.com/hearandheal_blr/",
+    facebook: "#",
+    linkedin: "#"
+  },
+  {
+    id: 3,
+    name: "Nurture Cave",
+    category: "Wellness",
+    challenge: "A care-focused brand with no cohesive social identity.",
+    approach: "Created a consistent visual and content system around the brand's mission.",
+    outcome: "A cohesive presence that builds trust and community.",
+    instagram: "https://www.instagram.com/nurturecave_official/",
+    facebook: "#",
+    linkedin: "#"
+  },
+  {
+    id: 4,
+    name: "Dr. Safina Career Psych",
+    category: "Personal Brand",
+    challenge: "Clinical career psychology getting lost among generic motivational coaching.",
+    approach: "Built an authoritative, research-backed content presence with a distinct expert voice.",
+    outcome: "A credible personal brand that stands apart from coaching rhetoric.",
+    instagram: "https://www.instagram.com/drsafinacareerpsych/",
+    facebook: "#",
+    linkedin: "#"
+  },
+  {
+    id: 5,
+    name: "Builder Bro",
+    category: "Construction",
+    challenge: "A construction brand with no social presence or inbound from social.",
+    approach: "Launched branded content and Meta ad campaigns engineered for qualified leads.",
+    outcome: "An active social channel built to generate construction leads.",
+    instagram: "https://www.instagram.com/builder_bro_official/",
+    facebook: "#",
+    linkedin: "#"
+  }
+];
+
 export const skills = [
   { name: "Social Media Management", category: "marketing", level: 95 },
   { name: "Content Strategy & Planning", category: "marketing", level: 92 },

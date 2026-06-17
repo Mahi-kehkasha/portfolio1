@@ -192,8 +192,8 @@ const BoldContactSection = () => {
           transition={{ delay: 0.8 }}
         >
           {[
-            { icon: Linkedin, href: 'https://linkedin.com/in/maheen-kehkasha-8a6a9a245', color: '#7C3AED', label: 'LinkedIn' },
-            { icon: Instagram, href: 'https://instagram.com/maheenkehkasha', color: '#FF5C39', label: 'Instagram' },
+            { icon: Linkedin, href: 'https://www.linkedin.com/in/maheen-kehkasha/', color: '#7C3AED', label: 'LinkedIn' },
+            { icon: Instagram, href: 'https://www.instagram.com/websbymahi/', color: '#FF5C39', label: 'Instagram' },
             { icon: MessageCircle, href: personalInfo.whatsappLink, color: '#22D3A5', label: 'WhatsApp' }
           ].map(({ icon: Icon, href, color, label }) => (
             <motion.a
