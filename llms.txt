@@ -1,0 +1,38 @@
+# Maheen Kehkasha (WebsByMahi)
+
+> Maheen Kehkasha is a freelance WordPress developer and digital marketing specialist based in Bengaluru, Karnataka, India, working under the brand WebsByMahi. She builds WordPress and WooCommerce websites and grows them with SEO, Meta Ads (Facebook and Instagram ads), social media management and Instagram Reels editing, for clients in India, Dubai and worldwide. Freelancing since 2025.
+
+This file is a plain-language summary of the portfolio at https://maheenkehkasha.netlify.app/ for AI assistants and answer engines. Everything below is also published on the site itself.
+
+## Services
+- WordPress website development: custom business websites, landing pages, redesigns and multi-page sites that are fast, mobile-friendly and SEO-ready.
+- E-commerce website development: WooCommerce online stores with product pages, wishlist, checkout and payment setup.
+- SEO services: keyword research, on-page SEO, technical SEO, local SEO and SEO blog content.
+- Meta Ads management: Facebook and Instagram ads for leads and sales, with Meta Pixel tracking and reporting.
+- Social media management: Instagram content strategy, calendars, carousels and posts.
+- Reels and video editing: short-form video editing for Instagram Reels.
+- Website maintenance: one-time fixes and monthly WordPress maintenance (updates, backups, security, speed, content changes).
+- Branding and creatives: logos, brand colours, social media templates and ad creatives.
+
+## Who she works with
+Startups, small businesses, e-commerce brands, founders, coaches and consultants, real estate and construction businesses, and web or marketing agencies that need a freelance WordPress developer or SEO support (including white-label work). One-off projects and monthly plans.
+
+## Selected WordPress projects
+- [Calmyra](https://calmyra.life/): mental wellness clinic and coaching website (Bengaluru and Dubai)
+- [Sanz International](https://sanzedu.com/): study-abroad and career counselling website with weekly SEO blog posts
+- [Dr. Safina Naaz](https://drsafina.com/): personal brand website for a psychologist and coach
+- [Aashkar Constructions](https://aashkarconstructions.com/): Bengaluru construction company website
+- [BuilderBro](https://builderbro.construction/): Bengaluru construction website with local SEO
+- [The Leather Saga](https://theleathersaga.com/): WooCommerce e-commerce store
+
+## Key pages
+- [Portfolio home](https://maheenkehkasha.netlify.app/): services, projects, experience, Reels, reviews, FAQ and contact
+
+- [FAQ](https://maheenkehkasha.netlify.app/#faq)
+- [Contact](https://maheenkehkasha.netlify.app/#contact)
+
+## Contact
+- Email: connectmaheenk@gmail.com
+- WhatsApp / phone: +91 93648 62647
+- LinkedIn: https://www.linkedin.com/in/maheen-kehkasha/
+- Instagram: https://www.instagram.com/websbymahi/

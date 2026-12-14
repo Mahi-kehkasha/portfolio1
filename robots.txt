@@ -1,0 +1,7 @@
+# robots.txt for https://maheenkehkasha.netlify.app/
+# The whole site is open to all search engines and AI search crawlers
+# (Googlebot, Bingbot, OAI-SearchBot/GPTBot, PerplexityBot, ClaudeBot and others).
+User-agent: *
+Allow: /
+
+Sitemap: https://maheenkehkasha.netlify.app/sitemap.xml
