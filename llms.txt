@@ -27,9 +27,15 @@ Startups, small businesses, e-commerce brands, founders, coaches and consultants
 
 ## Key pages
 - [Portfolio home](https://maheenkehkasha.netlify.app/): services, projects, experience, Reels, reviews, FAQ and contact
-
 - [FAQ](https://maheenkehkasha.netlify.app/#faq)
 - [Contact](https://maheenkehkasha.netlify.app/#contact)
+
+## Service pages
+- [WordPress Website Development](https://maheenkehkasha.netlify.app/wordpress-website-development/): Business sites, landing pages, WooCommerce
+- [SEO Services](https://maheenkehkasha.netlify.app/seo-services/): Keyword research, technical and local SEO
+- [Meta Ads Management](https://maheenkehkasha.netlify.app/meta-ads-management/): Facebook and Instagram ads for leads
+- [Social Media Management](https://maheenkehkasha.netlify.app/social-media-management/): Content strategy and Reels editing
+- [Website Design and Maintenance](https://maheenkehkasha.netlify.app/website-design-maintenance/): Redesigns, fixes and monthly care
 
 ## Contact
 - Email: connectmaheenk@gmail.com

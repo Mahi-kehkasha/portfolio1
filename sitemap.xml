@@ -6,4 +6,29 @@
     <image:image><image:loc>https://maheenkehkasha.netlify.app/og-image.jpg</image:loc></image:image>
     <image:image><image:loc>https://maheenkehkasha.netlify.app/mahi.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://maheenkehkasha.netlify.app/wordpress-website-development/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://maheenkehkasha.netlify.app/og/wordpress-website-development.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://maheenkehkasha.netlify.app/seo-services/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://maheenkehkasha.netlify.app/og/seo-services.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://maheenkehkasha.netlify.app/meta-ads-management/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://maheenkehkasha.netlify.app/og/meta-ads-management.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://maheenkehkasha.netlify.app/social-media-management/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://maheenkehkasha.netlify.app/og/social-media-management.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://maheenkehkasha.netlify.app/website-design-maintenance/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://maheenkehkasha.netlify.app/og/website-design-maintenance.jpg</image:loc></image:image>
+  </url>
 </urlset>
